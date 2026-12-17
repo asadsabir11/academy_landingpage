@@ -156,6 +156,23 @@
     .badge{font-size:14px;font-weight:600;color:#2f4a68}
     .badge:before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
 
+    /* Books */
+    .books{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .book{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:20px;padding:22px;background:#fff;transition:transform .2s,box-shadow .2s}
+    .book:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .book-cover{border-radius:10px;overflow:hidden;box-shadow:0 12px 28px rgba(5,25,55,.18);margin-bottom:18px;aspect-ratio:1055/1491;background:var(--soft)}
+    .book-cover img{width:100%;height:100%;object-fit:cover}
+    .book-code{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+    .book h3{font-size:19px;color:var(--navy);line-height:1.3;margin-bottom:8px}
+    .book p{margin:0 0 16px;color:var(--muted);font-size:15px}
+    .book-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .book-price{font-weight:800;color:var(--navy)}
+    .book-price small{font-weight:500;color:var(--muted)}
+    .book-cta{font-weight:700;color:var(--blue)}
+    .book:hover .book-cta{text-decoration:underline}
+    .books-perks{display:flex;justify-content:center;gap:10px 28px;flex-wrap:wrap;margin:28px 0 0;font-weight:600;color:#2f4a68;font-size:15px}
+    .books-perks span:before{content:"✓";color:var(--green);font-weight:900;margin-right:8px}
+
     /* Pricing */
     .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:980px;margin:0 auto}
     .price-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--border);border-radius:22px;padding:32px;box-shadow:var(--shadow)}
@@ -273,6 +290,7 @@
     @media(max-width:1020px){
       .navlinks{display:none}
       .subjects,.demo-grid{grid-template-columns:1fr 1fr}
+      .books{grid-template-columns:1fr 1fr}
       .cred-grid{grid-template-columns:1fr 1fr}
       .t-grid{grid-template-columns:1fr}
     }
@@ -282,6 +300,7 @@
       .hero-grid{gap:32px}
       .hero-figure{max-width:520px}
       .price-grid,.steps{grid-template-columns:1fr}
+      .books{grid-template-columns:1fr;max-width:400px;margin:0 auto}
       .selector{padding:28px;gap:24px}
       .selector h2{font-size:32px}
       .meet-grid{gap:32px}
@@ -343,7 +362,7 @@
     <div class="container">
       <nav>
         <a class="brand" href="#top"><img class="brand-logo" src="assets/logo.png" alt="The Digital Tutor logo" width="166" height="115"><span>The Digital Tutor</span></a>
-        <div class="navlinks"><a href="#subjects">Subjects</a><a href="#fees">Group vs Private</a><a href="#demos">Demo Lessons</a><a href="#teacher">Your Teacher</a><a href="#faq">FAQ</a></div>
+        <div class="navlinks"><a href="#subjects">Subjects</a><a href="#fees">Group vs Private</a><a href="#demos">Demo Lessons</a><a href="#teacher">Your Teacher</a><a href="#books">Books</a><a href="#faq">FAQ</a></div>
         <a class="btn btn-wa btn-sm" data-wa="I would like information about A/O Level tuition." data-cta="header"><svg class="icon"><use href="#i-wa"/></svg>WhatsApp</a>
       </nav>
     </div>
@@ -638,6 +657,42 @@
       </div>
     </section>
 
+    <!-- 8b. Books -->
+    <section class="alt" id="books">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Written by Dr. Ibrahim Malick</div>
+          <h2>Interactive Exam Workbooks</h2>
+          <p>Book, QR-linked video lessons and WhatsApp study support — all in one. Study the same way you learn in class.</p>
+        </div>
+        <div class="books">
+          <a class="book" href="https://academy.thedigitaltutor.net/o-level/computer-science-book" target="_blank" rel="noopener" data-track="book_click" data-book="o-level-cs">
+            <div class="book-cover"><img src="assets/book-o-level-cs-workbook-cover.jpg" alt="O Level Computer Science Workbook cover" width="520" height="735" loading="lazy" decoding="async"></div>
+            <div class="book-code">Cambridge O Level 2210</div>
+            <h3>O Level Computer Science Workbook</h3>
+            <p>All 10 chapters of the 2210 syllabus — Paper 1 &amp; Paper 2, worked examples and QR-linked video lessons.</p>
+            <div class="book-foot"><span class="book-price">PKR 3,000 <small>Paperback</small></span><span class="book-cta">View &amp; Order →</span></div>
+          </a>
+          <a class="book" href="https://academy.thedigitaltutor.net/a-level/computer-science-book-vol-1" target="_blank" rel="noopener" data-track="book_click" data-book="a-level-cs-vol1">
+            <div class="book-cover"><img src="assets/book-a-level-cs-vol1-workbook-cover.jpg" alt="AS &amp; A Level Computer Science Workbook — Volume 1 cover" width="520" height="735" loading="lazy" decoding="async"></div>
+            <div class="book-code">Cambridge AS &amp; A Level 9618</div>
+            <h3>AS &amp; A Level Computer Science Workbook — Volume 1</h3>
+            <p>Fundamentals, algorithms, programming and data representation — the first half of the 9618 syllabus.</p>
+            <div class="book-foot"><span class="book-price">PKR 3,000 <small>Paperback</small></span><span class="book-cta">View &amp; Order →</span></div>
+          </a>
+          <a class="book" href="https://academy.thedigitaltutor.net/a-level/computer-science-book-vol-2" target="_blank" rel="noopener" data-track="book_click" data-book="a-level-cs-vol2">
+            <div class="book-cover"><img src="assets/book-a-level-cs-vol2-workbook-cover.jpg" alt="AS &amp; A Level Computer Science Workbook — Volume 2 cover" width="520" height="735" loading="lazy" decoding="async"></div>
+            <div class="book-code">Cambridge AS &amp; A Level 9618</div>
+            <h3>AS &amp; A Level Computer Science Workbook — Volume 2</h3>
+            <p>Computer systems, networks, databases and advanced topics — the second half of the 9618 syllabus.</p>
+            <div class="book-foot"><span class="book-price">PKR 3,000 <small>Paperback</small></span><span class="book-cta">View &amp; Order →</span></div>
+          </a>
+        </div>
+        <div class="books-perks"><span>Scan for video lessons</span><span>Ask on WhatsApp</span><span>Exam-style practice questions</span></div>
+        <div class="center"><a class="btn btn-dark btn-lg" href="https://academy.thedigitaltutor.net/books" target="_blank" rel="noopener" data-track="books_view_all">See All Books</a></div>
+      </div>
+    </section>
+
     <!-- 9. How it works -->
     <section>
       <div class="container">
@@ -732,7 +787,7 @@
     });
 
     document.querySelectorAll('[data-track]').forEach(function (a) {
-      a.addEventListener('click', function () { track(a.dataset.track); });
+      a.addEventListener('click', function () { track(a.dataset.track, a.dataset.book ? { book: a.dataset.book } : {}); });
     });
 
     // Demo videos: show a thumbnail, load the YouTube player only when played.
